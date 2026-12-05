@@ -1,0 +1,6 @@
+[
+  {"name": "IN-SAMPLE", "weekend": [5, 6], "years": [2015, 2080],
+   "fixed_annual": ["01-26", "05-01", "08-15", "10-02", "12-25"],
+   "holidays": ["2026-03-04", "2026-11-09", "2027-03-22", "2027-10-29"],
+   "_note": "Sample calendar for demonstration: fixed-date national holidays plus a few illustrative movable dates. Supply the exchange's published list in production."}
+]
