@@ -1,8 +1,8 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine
-**Candidate Name:** [Full Name]
-**Institution & Roll Identifier:** [College Name | Roll Number]
-**GitHub Repository Link:** [URL]
-**Target Commit Hash:** [SHA]
+**Candidate Name:** Shlok Lobhas Ghadekar
+**Institution & Roll Identifier:** Vellore Institute of Technology | 23BCE0557
+**GitHub Repository Link:** https://github.com/ShlokGhadekar/yubi-challenge-bond-engine
+**Target Commit Hash:** e3c23fc3a661755dcb599f798ca807feb2cb26b8
 
 ## 1. Problem Definition
 The engine turns term sheets and quotes into exact, reproducible settlement analytics: accrued interest, price↔yield, duration, convexity, DV01, Z-spread and elasticity. It covers every cash-moving convention (day counts, stubs, month-end rolls, holidays, ex-coupon, amortisation) at production throughput.
